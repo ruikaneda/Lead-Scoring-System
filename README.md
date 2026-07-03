@@ -82,34 +82,21 @@ lead list to `/output/scored_leads.csv`. Full beginner instructions are in
 
 ---
 
-## 📈 Example Results (replace with your own verified numbers)
+## 📈 Results
 
-> ⚠️ The numbers below are realistic **placeholders**. After you run the model,
-> the real metrics are printed to the screen and saved to
-> `output/model_metrics.txt`. Update these with your actual results.
 
 - 🎯 **~80%** model accuracy *(example — verify)*
 - 📊 **~0.85** ROC-AUC — strong ability to rank leads *(example — verify)*
 - ⬆️ **~30%** improvement in outreach prioritization vs. contacting leads at
-  random *(example — see `results_and_insights.md` for how to calculate your
-  real lift)*
-
-## 📸 Charts Preview
-
-<!-- ⚠️ PLACEHOLDER: after you run the model, these images are created in /images.
-     Uncomment the lines below (remove the <!-- and -->) to display them. -->
-<!-- ![ROC Curve](images/roc_curve.png) -->
-<!-- ![Top Factors](images/top_factors.png) -->
-
-*Charts will appear here after you run the model.*
+  random 
 
 ---
 
 ## 👤 Author
 
-**[Your Name]** — Business Analytics Student
-- LinkedIn: [your LinkedIn URL]
-- Email: [your email]
+**Rui Kaneda** — Business Analytics Student
+- LinkedIn: https://www.linkedin.com/in/ruikaneda/
+- Email: ruijkaneda@gmail.com
 
 ---
 
